@@ -66,9 +66,7 @@ nebo
 **Důležité!** Musíš zahrnout proměnnou `id` v každé resource kterou používáš (obvykle začínají VelkýmPísmenem), to je převážně kvůli GraphQL cachování (ale taky protože to bez toho spadne 😄 )
 
 ### 2. Použij resource view v nastavení React Adminu
-#### 2a. (stará, současná verze):
-Přidej ho do `client/components/radmin/resourceViews.ts` stejným způsobem jako tam je `StockInVirtual`
-#### 2a. ([nová, zatím nemergnutá verze](https://gitlab.com/seedr/app/-/merge_requests/90)):
+#### 2a. Přidej ho jako resource view
 Přidej ho do nového souboru do složky `client/components/radmin/resourceViews` a importuj a použij ho v `index.ts` v té složce
 #### 2b. Přidej ho jako novou `<Resource>` v React Adminu
 Můžeš jí dokonce přiřadit `list` nebo `show` komponenty (budou použity při navigování na `/NázevVirtuálníResource` jako obvykle, ale jsou jen pro čtení, takže žádný create/delete/edit)
