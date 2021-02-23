@@ -66,9 +66,7 @@ or
 **Important!** Include `id` field in every resource you query (they're usually Capitalized), this is mainly for GraphQL caching (but also it throws errors without it.. 😄 ).
 
 ### 2. Include the resource view in React Admin config
-#### 2a. (old, current version):
-Add it to `client/components/radmin/resourceViews.ts` in the same way `StockInVirtual` is added
-#### 2a. ([new, not-added-yet version](https://gitlab.com/seedr/app/-/merge_requests/90)):
+#### 2a. Add it as a resource view
 Add it to a new file into `client/components/radmin/resourceViews` folder, and import and use it in the `index.ts` there
 #### 2b. Add it as a new `<Resource>` in React Admin
 You can even assign `list` or `show` components to this new Resource (they will be used when navigating to `/VirtualResourceName` as usual, but are read-only, so no create/delete/edit)
